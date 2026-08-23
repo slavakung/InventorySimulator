@@ -1,0 +1,3 @@
+experiment:
+  periods: 12
+  metrics: [fill_rate, stockout_units]

@@ -1,0 +1,11 @@
+experiment,metric,value,unit
+basic_policy_demo,holding_cost,3875.28,currency
+basic_policy_demo,procurement_cost,19248,currency
+basic_policy_demo,service_level,0.982333,ratio
+basic_policy_demo,fill_rate,0.988407,ratio
+basic_policy_demo,inventory_turns,929.337,turns
+basic_policy_demo,bullwhip_ratio,4.43264,ratio
+basic_policy_demo,forecast_bias,-0.0606667,units
+basic_policy_demo,forecast_rmse,2.3107,units
+basic_policy_demo,waste_units,0,units
+basic_policy_demo,stockout_units,176,units

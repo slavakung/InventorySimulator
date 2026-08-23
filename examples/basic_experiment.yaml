@@ -1,0 +1,27 @@
+experiment:
+  name: basic_policy_demo
+  type: inventory_policy_comparison
+  periods: 30
+  replications: 100
+  seed: 42
+  metrics: [holding_cost, procurement_cost, service_level, fill_rate, inventory_turns, bullwhip_ratio, forecast_bias, forecast_rmse, waste_units, stockout_units]
+simulator:
+  initial_inventory: 10
+  inventory_capacity: 50
+  forecast_horizon: 5
+  forecast_max_k: 30
+  demand:
+    poisson_lambda: 5.0
+supplier:
+  id: 1
+  lead_time: 2
+  acceptance_probability: 0.85
+  fixed_cost: 1.0
+  unit_cost: 1.0
+  capacity_per_period: 100
+policy:
+  type: forecast_pipeline
+  safety_stock: 3
+  supplier_selector: lowest_cost
+costs:
+  holding_per_unit_period: 0.08

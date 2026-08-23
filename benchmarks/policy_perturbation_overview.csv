@@ -1,0 +1,14 @@
+policy,perturb_mode,perturb_level,mean_cost,mean_unsat,mean_excess
+forecast_aware,relative,-0.2,698.95381625,5.7636875,143.2993125
+base_stock,na,0.0,702.61553125,22.573375,15.0938125
+forecast_aware,relative,-0.1,746.7482875,4.7419375,214.085375
+reorder_point,na,0.0,776.30170625,40.7459375,8.3695625
+forecast_aware,none,0.0,830.76702,4.299125,341.780875
+forecast_aware,absolute,0.05,953.94146,6.37,509.41725
+forecast_aware,relative,0.1,960.7814775,4.238125,541.761875
+forecast_aware,absolute,-0.05,1026.9637525,5.048875,652.7794375
+forecast_aware,relative,0.2,1153.7421375,4.813625,831.3895
+forecast_aware,absolute,-0.1,1226.6484750000002,6.423375,962.7403125
+forecast_aware,absolute,0.1,1228.58170125,13.631625,861.9661875
+forecast_aware,relative,0.4,1676.2156499999999,8.962,1613.0433125
+forecast_aware,absolute,0.2,1888.3214862500001,27.706,1757.7356875
